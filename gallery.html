@@ -3,33 +3,35 @@
 <html lang="en-US">
 
 <head>
+    <title>Web App</title>
+
     <style>
-        body {
+        .background {
             background-image: url("./assets/background.jpg");
         }
 
-        header img, footer img {
+        .bgimg {
             width: 100%;
         }
 
-        nav {
+        .navbar {
             text-align: center;
         }
 
-        h1 {
+        .title {
             text-align: center;
             text-decoration: underline;
             color: RGB(0, 139, 139);
         }
 
-        section {
+        .images-collection {
             display: flex;
             flex-direction: row;
             justify-content: center;
             gap: 5px;
         }
 
-        section img {
+        .images-collection .main-img {
             width: 250px;
             height: 180px;
             border: 5px solid purple;
@@ -37,12 +39,12 @@
     </style>
 </head>
 
-<body>
+<body class="background">
     <header>
-        <img src="./assets/header.png" alt="header image" />
+        <img src="./assets/header.png" class="bgimg" alt="header image" />
     </header>
 
-    <nav>
+    <nav class="navbar">
         <p>
             <a href="index.html">Home</a>
             |
@@ -57,18 +59,18 @@
     </nav>
 
     <article>
-        <h1>Image Gallery</h1>
+        <h1 class="title">Image Gallery</h1>
 
-        <section>
-              <img src="./assets/sea.jpg" />
-              <img src="./assets/butterfly.jpg" />
-              <img src="./assets/java01.jpg" />
-              <img src="./assets/html01.jpg" />
+        <section class="images-collection">
+              <img src="./assets/sea.jpg" class="main-img" />
+              <img src="./assets/butterfly.jpg" class="main-img" />
+              <img src="./assets/java01.jpg" class="main-img" />
+              <img src="./assets/html01.jpg" class="main-img" />
         </section>
     </article>
 
     <footer>
-        <img src="./assets/footer.png" alt="footer image" />
+        <img src="./assets/footer.png" class="bgimg" alt="footer image" />
     </footer>
 </body>
 
