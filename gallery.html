@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+
+<head>
+    <style>
+        body {
+            background-image: url("./assets/background.jpg");
+        }
+
+        header img, footer img {
+            width: 100%;
+        }
+
+        nav {
+            text-align: center;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            color: RGB(0, 139, 139);
+        }
+
+        section {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        section img {
+            width: 250px;
+            height: 180px;
+            border: 5px solid purple;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="./assets/header.png" alt="header image" />
+    </header>
+
+    <nav>
+        <p>
+            <a href="index.html">Home</a>
+            |
+            <a href="course.html">Course</a>
+            |
+            <a href="about.html">About</a>
+            |
+            <a href="contact.html">Contact</a>
+            |
+            <a href="gallery.html">Gallery</a>
+        </p>
+    </nav>
+
+    <article>
+        <h1>Image Gallery</h1>
+
+        <section>
+              <img src="./assets/sea.jpg" />
+              <img src="./assets/butterfly.jpg" />
+              <img src="./assets/java01.jpg" />
+              <img src="./assets/html01.jpg" />
+        </section>
+    </article>
+
+    <footer>
+        <img src="./assets/footer.png" alt="footer image" />
+    </footer>
+</body>
+
+</html>
